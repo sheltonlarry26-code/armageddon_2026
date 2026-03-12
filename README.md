@@ -1,4 +1,4 @@
-# Armageddon 2026 — Multi-Region AWS Infrastructure (Terraform)
+# Terraform Infrastructure Platform — Multi-Region AWS Deployment
 
 A production-grade, multi-region AWS architecture deployed entirely with Terraform. Two independent regions — **Tokyo** (data authority) and **São Paulo** (stateless compute) — connected via Transit Gateway peering, with APPI-compliant data residency controls.
 
